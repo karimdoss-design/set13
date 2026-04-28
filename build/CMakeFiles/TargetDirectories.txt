@@ -1,0 +1,4 @@
+/home/karim/gtest-demo/build/CMakeFiles/factorize_test.dir
+/home/karim/gtest-demo/build/CMakeFiles/test.dir
+/home/karim/gtest-demo/build/CMakeFiles/edit_cache.dir
+/home/karim/gtest-demo/build/CMakeFiles/rebuild_cache.dir

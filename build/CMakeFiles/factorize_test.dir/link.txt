@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/factorize_test.dir/test_prime.cpp.o -o factorize_test  /usr/lib/x86_64-linux-gnu/libgtest_main.a /usr/lib/x86_64-linux-gnu/libgtest.a 

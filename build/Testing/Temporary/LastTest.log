@@ -1,0 +1,138 @@
+Start testing: Apr 28 14:07 EEST
+----------------------------------------------------------
+1/5 Testing: FactorizeTest.HandlesOne
+1/5 Test: FactorizeTest.HandlesOne
+Command: "/home/karim/gtest-demo/build/factorize_test" "--gtest_filter=FactorizeTest.HandlesOne" "--gtest_also_run_disabled_tests"
+Directory: /home/karim/gtest-demo/build
+"FactorizeTest.HandlesOne" start time: Apr 28 14:07 EEST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = FactorizeTest.HandlesOne
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FactorizeTest
+[ RUN      ] FactorizeTest.HandlesOne
+[       OK ] FactorizeTest.HandlesOne (0 ms)
+[----------] 1 test from FactorizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"FactorizeTest.HandlesOne" end time: Apr 28 14:07 EEST
+"FactorizeTest.HandlesOne" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/5 Testing: FactorizeTest.HandlesPrimeNumber
+2/5 Test: FactorizeTest.HandlesPrimeNumber
+Command: "/home/karim/gtest-demo/build/factorize_test" "--gtest_filter=FactorizeTest.HandlesPrimeNumber" "--gtest_also_run_disabled_tests"
+Directory: /home/karim/gtest-demo/build
+"FactorizeTest.HandlesPrimeNumber" start time: Apr 28 14:07 EEST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = FactorizeTest.HandlesPrimeNumber
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FactorizeTest
+[ RUN      ] FactorizeTest.HandlesPrimeNumber
+[       OK ] FactorizeTest.HandlesPrimeNumber (0 ms)
+[----------] 1 test from FactorizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"FactorizeTest.HandlesPrimeNumber" end time: Apr 28 14:07 EEST
+"FactorizeTest.HandlesPrimeNumber" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/5 Testing: FactorizeTest.HandlesCompositeNumber
+3/5 Test: FactorizeTest.HandlesCompositeNumber
+Command: "/home/karim/gtest-demo/build/factorize_test" "--gtest_filter=FactorizeTest.HandlesCompositeNumber" "--gtest_also_run_disabled_tests"
+Directory: /home/karim/gtest-demo/build
+"FactorizeTest.HandlesCompositeNumber" start time: Apr 28 14:07 EEST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = FactorizeTest.HandlesCompositeNumber
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FactorizeTest
+[ RUN      ] FactorizeTest.HandlesCompositeNumber
+[       OK ] FactorizeTest.HandlesCompositeNumber (0 ms)
+[----------] 1 test from FactorizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"FactorizeTest.HandlesCompositeNumber" end time: Apr 28 14:07 EEST
+"FactorizeTest.HandlesCompositeNumber" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/5 Testing: FactorizeTest.HandlesPowerOfPrime
+4/5 Test: FactorizeTest.HandlesPowerOfPrime
+Command: "/home/karim/gtest-demo/build/factorize_test" "--gtest_filter=FactorizeTest.HandlesPowerOfPrime" "--gtest_also_run_disabled_tests"
+Directory: /home/karim/gtest-demo/build
+"FactorizeTest.HandlesPowerOfPrime" start time: Apr 28 14:07 EEST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = FactorizeTest.HandlesPowerOfPrime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FactorizeTest
+[ RUN      ] FactorizeTest.HandlesPowerOfPrime
+[       OK ] FactorizeTest.HandlesPowerOfPrime (0 ms)
+[----------] 1 test from FactorizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FactorizeTest.HandlesPowerOfPrime" end time: Apr 28 14:07 EEST
+"FactorizeTest.HandlesPowerOfPrime" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/5 Testing: FactorizeTest.HandlesLargerNumber
+5/5 Test: FactorizeTest.HandlesLargerNumber
+Command: "/home/karim/gtest-demo/build/factorize_test" "--gtest_filter=FactorizeTest.HandlesLargerNumber" "--gtest_also_run_disabled_tests"
+Directory: /home/karim/gtest-demo/build
+"FactorizeTest.HandlesLargerNumber" start time: Apr 28 14:07 EEST
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = FactorizeTest.HandlesLargerNumber
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FactorizeTest
+[ RUN      ] FactorizeTest.HandlesLargerNumber
+[       OK ] FactorizeTest.HandlesLargerNumber (0 ms)
+[----------] 1 test from FactorizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FactorizeTest.HandlesLargerNumber" end time: Apr 28 14:07 EEST
+"FactorizeTest.HandlesLargerNumber" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Apr 28 14:07 EEST
